@@ -1,4 +1,8 @@
+
 import type { Route } from "./+types/home";
+import DazzlingDivaNavbar from "~/Components/Navbar";
+import HeroSlider from "~/Components/Hero";
+import CategorySection from "~/Components/Category";
 
 export function meta({}: Route.MetaArgs) {
   return [
@@ -8,5 +12,9 @@ export function meta({}: Route.MetaArgs) {
 }
 
 export default function Home() {
-  return <>Hello, World!</>;
+  return <>
+  <DazzlingDivaNavbar />
+  <HeroSlider />
+  <CategorySection />
+  </>;
 }
